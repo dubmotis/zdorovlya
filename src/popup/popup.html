@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Health Extension</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="hero card">
+        <div class="hero-top">
+          <h1>ЗДОРОВЛЯ 1.0</h1>
+          <a id="openOptions" href="#">Налаштування</a>
+        </div>
+        <p id="levelTitle" class="level-title">Диванна картопля</p>
+        <div class="hero-stats">
+          <div class="pill"><span>Рівень</span><strong id="level">1</strong></div>
+          <div class="pill"><span>Серія</span><strong id="streak">0 дн</strong></div>
+        </div>
+        <div class="xp-wrap">
+          <div class="xp-header"><span>XP</span><span id="xpLabel">0 / 100</span></div>
+          <div class="xp-track"><div id="xpFill" class="xp-fill"></div></div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card stat">
+          <h2>Сьогодні</h2>
+          <p><strong id="todayCompleted">0</strong> виконано</p>
+          <p><strong id="todayPoints">0</strong> балів</p>
+        </article>
+        <article class="card stat">
+          <h2>Тиждень</h2>
+          <p><strong id="weekCompleted">0</strong> виконано</p>
+          <p><strong id="weekPoints">0</strong> балів</p>
+        </article>
+      </section>
+
+      <section class="card achievements">
+        <h2>Останні досягнення</h2>
+        <ul id="achievementsList" class="ach-list">
+          <li class="empty">Ще немає досягнень</li>
+        </ul>
+      </section>
+
+      <section class="card controls">
+        <button id="toggleReminders" type="button">Пауза нагадувань</button>
+      </section>
+
+      <section id="debugPanel" class="card debug hidden">
+        <h2>Debug</h2>
+        <label class="debug-field">
+          <span>Зона для прев'ю</span>
+          <select id="debugZone"></select>
+        </label>
+        <div class="debug-actions">
+          <button id="previewNotification" type="button">Показати тестове сповіщення</button>
+          <button id="applyDemoStats" type="button">Виставити демо до 8 рівня</button>
+        </div>
+        <p id="debugStatus" class="debug-status"></p>
+      </section>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

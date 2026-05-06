@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Налаштування Health Extension</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Health Extension</h1>
+        <p>Оберіть цільові зони та інтервали нагадувань.</p>
+      </header>
+
+      <section class="card">
+        <h2>Цільові зони</h2>
+        <form id="zonesForm" class="zones"></form>
+      </section>
+
+      <section class="card">
+        <h2>Інтервали (хв)</h2>
+        <form id="intervalsForm" class="intervals"></form>
+      </section>
+
+      <section class="card">
+        <label class="switch">
+          <input id="enabled" type="checkbox" checked />
+          <span>Нагадування увімкнені</span>
+        </label>
+        <label class="switch">
+          <input id="debugMode" type="checkbox" />
+          <span>Debug mode (прев'ю сповіщень і демо-статистика)</span>
+        </label>
+      </section>
+
+      <section class="actions">
+        <button id="saveBtn" type="button">Зберегти</button>
+        <p id="status"></p>
+      </section>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

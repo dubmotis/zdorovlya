@@ -1,0 +1,215 @@
+:root {
+  --bg: #f3f7ef;
+  --card: #ffffff;
+  --ink: #1b2a1f;
+  --muted: #5b6d61;
+  --accent: #2f8f5b;
+  --accent-2: #f7c66a;
+  --border: #d9e5d8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  font-family: "Nunito", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 10%, #fff9e8, transparent 35%),
+    radial-gradient(circle at 90% 20%, #e4f9ec, transparent 35%),
+    var(--bg);
+}
+
+.app {
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+  padding: 12px;
+  box-shadow: 0 6px 20px rgba(29, 52, 37, 0.08);
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-top h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.hero-top a {
+  color: var(--accent);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.hero-stats {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.level-title {
+  margin: 8px 2px 0;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.pill {
+  flex: 1;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+  background: #fbfffc;
+}
+
+.pill span {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.pill strong {
+  font-size: 18px;
+}
+
+.xp-wrap {
+  margin-top: 10px;
+}
+
+.xp-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.xp-track {
+  margin-top: 6px;
+  height: 10px;
+  background: #ebf3ea;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.xp-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transition: width 240ms ease;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.stat h2,
+.achievements h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.stat p {
+  margin: 4px 0;
+  color: var(--muted);
+}
+
+.stat strong {
+  color: var(--ink);
+}
+
+.ach-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ach-list li {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 6px 8px;
+  background: #fcfffd;
+  font-size: 12px;
+}
+
+.ach-list .empty {
+  color: var(--muted);
+}
+
+.controls button {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 14px;
+  background: var(--ink);
+  color: #fff;
+  cursor: pointer;
+}
+
+.controls button.paused {
+  background: #78511f;
+}
+
+.debug.hidden {
+  display: none;
+}
+
+.debug h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.debug-field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.debug-field select {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px;
+  color: var(--ink);
+  background: #fff;
+}
+
+.debug-actions {
+  display: grid;
+  gap: 8px;
+}
+
+.debug-actions button {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px;
+  background: #f7fbf8;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.debug-status {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  min-height: 16px;
+}
